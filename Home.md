@@ -13,6 +13,7 @@
 - [rancher](#rancher)
 - [longhorn](#longhorn)
 - [homepage](#homepage)
+- [techstack](#techstack)
 - [todo](#todo)
 
 ---
@@ -20,7 +21,7 @@
 # Purpose
 While following the [r/selfhosted](https://www.reddit.com/r/selfhosted/) sub-reddit, its asked multiple-times, "What do you use to document your homelab?"  This is an attempt to document what I use to document my homelab.  There is no one tool that I use, because there is no one tool with all the features that I need.
 
-Firstly, a little bit of information on my homelab.  I’m running a 24 node K8s cluster using a mix of ARM Raspberry Pi’s and AMD x86 small-form factor computers.  I'm using 3 nodes as control-plane nodes for high availability, utilizing haproxy and keepalived.  The remaining 21 systems are worker nodes.  I've configured both NFS and Longhorn for persistent storage.  Network routing is done by Traefik with DNS overloading, and "Let’s Encrypt" for providing SSL certs.
+Firstly, a little bit of information on my homelab.  I’m running a 24 node K8s cluster using a mix of ARM Raspberry Pi’s and AMD x86 small-form factor computers.  I'm using 3 nodes as control-plane nodes for high availability, utilizing haproxy and keepalived.  The remaining 21 systems are worker nodes.  I've configured both NFS and Longhorn for persistent storage.  Network routing is done by Traefik with DNS overloading, and "Let’s Encrypt" for providing SSL certs.  Checkout the techstack for my homelab [here](#techstack)
 
 I use the following tools for documentation:
 
