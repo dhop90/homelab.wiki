@@ -277,6 +277,8 @@ homepage example
 How I use homepage:
 > I use homepage as my dashboard to launch apps and view stats.
 
+# techstack
+![techstack.png](https://github.com/dhop90/homelab/blob/main/images/homepage.png)
 
 # :bulb: ToDo
 - document backup/restore
